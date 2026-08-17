@@ -1,0 +1,39 @@
+# Secrets / local configuration
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials/
+
+# WordPress / production artifacts
+wp-config.php
+*.sql
+*.sql.gz
+backups/
+
+# Archives / generated build artifacts
+*.zip
+*.tar
+*.tar.gz
+build/
+dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# PHP tooling
+vendor/
+.phpunit.result.cache
+
+# Local test data
+coverage/
+tmp/
